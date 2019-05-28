@@ -59,6 +59,32 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * Roll/Pitch:  0.5 Deg (RMS)
 * Heading: 2.0 Deg (RMS, after Hard-Iron Calibration) 
 
+## INS Reference Application
+
+### Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 or SPI (Selectable)
+
+### GPS Input Port:
+* OpenIMU300RI: RS-232, NMEA Messages, 38.4KBaud Default
+* OpenIMU300ZI: UART2, NMEA Messages, 38.4KBaud Default 
+
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 100Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: xyz), Heading (PGN: xyz), Roll/Pitch SSI (PGN: xyz)
+* OpenIMU300ZI UART Default Message: x0 packet, including scaled Lat/Long, Roll, Pitch, Heading, and Angular Rate
+* OpenIMU300ZI SPI Primary Message: Burst Data
+
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Iron Calibration, Turn On/Off Mags, Configure Turn Switch Threshold
+
+### Performance (Drive Test):
+* Dead Reckoning: TBD (m) after 10.0s GPS loss
+* Roll/Pitch:  0.5 Deg (RMS)
+* Heading: 2.0 Deg (RMS, after Hard-Iron Calibration) 
+
 # 3.0 Test Requirements:
 
 # 4.0 Test Results:
