@@ -172,6 +172,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 # 3.0 Test Requirements:
 
+* All Applications: Confirm Serial Bootloader works.
 * All Applications (OpenIMU300RI): Confirm Input/Output messages functional with Raspberry Pi3 and PyCAN card
 * All Applications (OpenIMU300ZI): Confirm Input/Output messages functional with python openimu driver and Aceinna Navigation Studio developers site
 * IMU Application Performance: Confirm Specifications by Product Test Report
