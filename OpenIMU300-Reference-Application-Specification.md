@@ -25,9 +25,32 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 * OpenIMU300RI Default Baud Rate: 500Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Acceleration (PGN xyz), Angular Rate (PGN xyz), Magnetic Field (PGN xyz)
-* OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Mangetic Field 
+* OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Magnetic Field 
 * OpenIMU300ZI SPI Primary Message: Burst Data
 
+### Performance (Guaranteed):
+See OpenIMU300RI and OpenIMU300ZI Data Sheets
+
+## VG_AHRS Reference Application
+
+### Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 or SPI (Selectable)
+
+### Debug/Console Port:
+* OpenIMU300RI: RS-232, 38.4KBaud Default
+* OpenIMU300ZI: UART2, 38.4KBaud Default 
+
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 100Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, SSI (PGN: xyz), Heading (PGN: xyz), Angular Rate (PGN: xyz)
+* OpenIMU300ZI UART Default Message: x0 packet, including scaled Roll, Pitch, Heading, Acceleration, Angular Rate, and Magnetic Field 
+* OpenIMU300ZI SPI Primary Message: Burst Data
+
+### Performance (Guaranteed):
+See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 # 3.0 Test Requirements:
 
