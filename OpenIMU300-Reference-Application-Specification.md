@@ -12,7 +12,7 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 
 ## IMU Reference Application
 
-###Primary Data Port:
+### Primary Data Port:
 * OpenIMU300RI: CAN
 * OpenIMU300ZI: UART1 or SPI (Selectable)
 
