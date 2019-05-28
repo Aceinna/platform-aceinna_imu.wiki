@@ -32,6 +32,9 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 * OpenIMU300RI, 
 * OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation 
 
+### Debug Messages:
+* 1Hz ASCII Data
+
 ### Performance (Guaranteed):
 See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
@@ -57,6 +60,9 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI
 * OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation 
 
+### Debug Messages:
+* 1Hz ASCII Data
+
 ### Performance (Drive Test):
 * Roll/Pitch:  0.5 Deg (RMS)
 * Heading: 2.0 Deg (RMS, after Hard-Iron Calibration) 
@@ -81,7 +87,10 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Input Messages:
 * OpenIMU300RI
-* OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation 
+* OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation
+
+### Debug Messages:
+* None
 
 ### Performance (Drive Test):
 * Dead Reckoning: TBD (m) after 10.0s GPS loss
@@ -104,8 +113,12 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Roll/Pitch SSI (PGN: xyz)
 * OpenIMU300ZI UART Default Message: l1 packet
+
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: None
+
+### Debug Messages:
+* 1Hz ASCII Data
 
 ## Compass Educational Application
 
@@ -127,6 +140,9 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: Hard_Soft Iron Cal
 
+### Debug Messages:
+* 1Hz ASCII Data
+
 ## GPS/GNSS Test Educational Application
 
 ### Primary Data Port:
@@ -146,6 +162,9 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: None
+
+### Debug Messages:
+* 1Hz ASCII Data
 
 # 3.0 Test Requirements:
 
