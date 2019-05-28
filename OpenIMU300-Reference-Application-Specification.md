@@ -65,7 +65,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI: CAN
 * OpenIMU300ZI: UART1 or SPI (Selectable)
 
-### GPS Input Port:
+### GPS/GNSS Input Port:
 * OpenIMU300RI: RS-232, NMEA Messages, 38.4KBaud Default
 * OpenIMU300ZI: UART2, NMEA Messages, 38.4KBaud Default 
 
@@ -125,13 +125,13 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: Hard_Soft Iron Cal
 
-## GPS Test Educational Application
+## GPS/GNSS Test Educational Application
 
 ### Primary Data Port:
 * OpenIMU300RI: CAN
 * OpenIMU300ZI: UART1 
 
-### Debug/Console Port:
+### GPS/GNSS Input Port:
 * OpenIMU300RI: RS-232, 38.4KBaud Default
 * OpenIMU300ZI: UART2, 38.4KBaud Default 
 
