@@ -147,4 +147,11 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 # 3.0 Test Requirements:
 
+* All Applications (OpenIMU300RI): Confirm Input/Output messages functional with Raspberry Pi3 and PyCAN card
+* All Applications (OpenIMU300ZI): Confirm Input/Output messages functional with python openimu driver and Aceinna Navigation Studio developers site
+* IMU Application Performance: Confirm Specifications by Product Test Report
+* VG_AHRS, INS Application Performance:  Confirm Typical Performance by Drive Test
+
 # 4.0 Test Results:
+
+* List results from Test of 3.0
