@@ -1,4 +1,4 @@
-## 1.0 Background
+# 1.0 Background
 
 OpenIMU300 family consists of OpenIMU300ZI and OpenIMU300RI modules.  Both of these modules have ST Micro M4 CPU, and 9-axis IMU (3-Axis Accelerometer, 3-Axis Gyro, and 3-Axis Magnetometer).  The OpenIMU300ZI has two UART ports and one SPI port.  The OpenIMU300RI has one CAN port and one RS-232 port.
 
@@ -8,27 +8,27 @@ There are also **Educational** applications used for learning the OpenIMU platfo
 
 Finally Aceinna publishes **Demo** applications which are demonstrations of certain features or capabilities.  **Demo** applications are not tested, not guaranteed in any way. These may not always work or require additional debugging to make work. Availability of **Demo** applications varies and **Demo** applications may or may not be included in release updates. 
 
-## 2.0 Detailed Specifications:
+# 2.0 Detailed Specifications:
 
-# IMU Reference Application
+## IMU Reference Application
 
-Primary Data Port:
-OpenIMU300RI - CAN
-OpenIMU300ZI - UART1 or SPI (Selectable)
+###Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 or SPI (Selectable)
 
-Debug/Console Port:
-OpenIMU300RI - RS-232, 38.4KBaud Default
-OpenIMU300ZI - UART2, 38.4KBaud Default 
+### Debug/Console Port:
+* OpenIMU300RI: RS-232, 38.4KBaud Default
+* OpenIMU300ZI: UART2, 38.4KBaud Default 
 
-Output Messages:
-OpenIMU300 Default Data Output Rate: 100Hz
-OpenIMU300RI Default Baud Rate: 500Kb/s
-OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
-OpenIMU300RI Primary Message: J-1939 based, Acceleration (PGN xyz), Angular Rate (PGN xyz), Magnetic Field (PGN xyz)
-OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Mangetic Field 
-OpenIMU300ZI SPI Primary Message: Burst Data
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 100Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, Acceleration (PGN xyz), Angular Rate (PGN xyz), Magnetic Field (PGN xyz)
+* OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Mangetic Field 
+* OpenIMU300ZI SPI Primary Message: Burst Data
 
 
-## 3.0 Test Requirements:
+# 3.0 Test Requirements:
 
-## 4.0 Test Results:
+# 4.0 Test Results:
