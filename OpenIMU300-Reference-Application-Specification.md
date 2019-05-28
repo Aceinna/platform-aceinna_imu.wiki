@@ -55,8 +55,9 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Iron Calibration, Turn On/Off Mags, Configure Turn Switch Threshold
 
-### Performance (Guaranteed):
-See OpenIMU300RI and OpenIMU300ZI Data Sheets
+### Performance (Drive Test):
+* Roll/Pitch:  0.5 Deg (RMS)
+* Heading: 2.0 Deg (RMS, after Hard-Iron Calibration) 
 
 # 3.0 Test Requirements:
 
