@@ -28,6 +28,9 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 * OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Magnetic Field 
 * OpenIMU300ZI SPI Primary Message: Burst Data
 
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR, Configure Packets
+
 ### Performance (Guaranteed):
 See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
@@ -48,6 +51,9 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI Primary Message: J-1939 based, SSI (PGN: xyz), Heading (PGN: xyz), Angular Rate (PGN: xyz)
 * OpenIMU300ZI UART Default Message: x0 packet, including scaled Roll, Pitch, Heading, Acceleration, Angular Rate, and Magnetic Field 
 * OpenIMU300ZI SPI Primary Message: Burst Data
+
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Iron Calibration, Turn On/Off Mags, Configure Turn Switch Threshold
 
 ### Performance (Guaranteed):
 See OpenIMU300RI and OpenIMU300ZI Data Sheets
