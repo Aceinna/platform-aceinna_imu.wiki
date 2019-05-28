@@ -143,7 +143,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 ### Debug Messages:
 * 1Hz ASCII Data
 
-## GPS/GNSS Test Educational Application
+## GPS_Test Educational Application
 
 ### Primary Data Port:
 * OpenIMU300RI: CAN
