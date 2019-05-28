@@ -53,7 +53,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300ZI SPI Primary Message: Burst Data
 
 ### Input Messages:
-* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Iron Calibration, Turn On/Off Mags, Configure Turn Switch Threshold
+* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Soft Iron Cal, Turn On/Off Mags, Configure Turn Switch Threshold
 
 ### Performance (Drive Test):
 * Roll/Pitch:  0.5 Deg (RMS)
@@ -78,12 +78,72 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300ZI SPI Primary Message: Burst Data
 
 ### Input Messages:
-* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Iron Calibration, Turn On/Off Mags, Configure Turn Switch Threshold
+* OpenIMU300RI, OpenIMU300ZI: Configure Orientation, Configure Baud Rate, Configure ODR,  Configure Packets, Hard_Soft Iron Cal, Turn On/Off Mags, Configure Turn Switch Threshold
 
 ### Performance (Drive Test):
 * Dead Reckoning: TBD (m) after 10.0s GPS loss
 * Roll/Pitch:  0.5 Deg (RMS)
 * Heading: 2.0 Deg (RMS, after Hard-Iron Calibration) 
+
+## Leveler Educational Application
+
+### Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 
+
+### Debug/Console Port:
+* OpenIMU300RI: RS-232, 38.4KBaud Default
+* OpenIMU300ZI: UART2, 38.4KBaud Default 
+
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 10Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, Roll/Pitch SSI (PGN: xyz)
+* OpenIMU300ZI UART Default Message: x0 packet, including Roll/Pitch and Angular Rate
+
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: None
+
+## Compass Educational Application
+
+### Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 
+
+### Debug/Console Port:
+* OpenIMU300RI: RS-232, 38.4KBaud Default
+* OpenIMU300ZI: UART2, 38.4KBaud Default 
+
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 10Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, Heading (PGN: xyz), Roll/Pitch SSI (PGN: xyz)
+* OpenIMU300ZI UART Default Message: x0 packet, including Roll/Pitch, Heading and Angular Rate
+
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: Hard_Soft Iron Cal
+
+## GPS Test Educational Application
+
+### Primary Data Port:
+* OpenIMU300RI: CAN
+* OpenIMU300ZI: UART1 
+
+### Debug/Console Port:
+* OpenIMU300RI: RS-232, 38.4KBaud Default
+* OpenIMU300ZI: UART2, 38.4KBaud Default 
+
+### Output Messages:
+* OpenIMU300 Default Data Output Rate: 10Hz
+* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+* OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: XYZ)
+* OpenIMU300ZI UART Default Message: x0 packet, including Lat/Long
+
+### Input Messages:
+* OpenIMU300RI, OpenIMU300ZI: None
 
 # 3.0 Test Requirements:
 
