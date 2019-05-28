@@ -26,7 +26,7 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Messages: J-1939 based, Acceleration (PGN 61485), Angular Rate (PGN 61482), Magnetic Field (PGN tba)
 * OpenIMU300ZI UART Default Message: z1 packet, including scaled XYZ Acceleration, XYZ Angular Rate, XYZ Magnetic Field, and time stamp. 
-* OpenIMU300ZI SPI Primary Message: Burst Data
+* OpenIMU300ZI SPI Primary Message: 0x3e Block Mode Read
 
 ### Input Messages:
 * OpenIMU300RI: Firmware Version (PGN 65242), Save Config (PGN 65361), Packet Rate (PGN 65365), Packet Type (PGN 65366), Digital Filter (PGN 65367), Orientation (PGN 65360) 
@@ -54,7 +54,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, SSI2 (PGN: 61481), Heading (PGN: tba), Angular Rate (PGN: 61482), Acceleration (PGN: 61485)
 * OpenIMU300ZI UART Default Message: a1 packet, including scaled Roll, Pitch, Heading, XYZ Acceleration, XYZ Angular Rate, and time stamp
-* OpenIMU300ZI SPI Primary Message: Burst Data
+* OpenIMU300ZI SPI Primary Message: 0x3e Block Mode Read
 
 ### Input Messages:
 * OpenIMU300RI: Firmware Version (PGN 65242), Save Config (PGN 65361), Packet Rate (PGN 65365), Packet Type (PGN 65366), Digital Filter (PGN 65367), Orientation (PGN 65360) 
@@ -85,7 +85,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: 65267), Heading (PGN: tba), SSI2 (PGN: 61481), Angular Rate (PGN 61482), Acceleration (PGN 61485)
 * OpenIMU300ZI UART Default Message: e1 packet, including scaled Lat/Long, Roll, Pitch, Heading, and Angular Rate
-* OpenIMU300ZI SPI Primary Message: Burst Data
+* OpenIMU300ZI SPI Primary Message: 0x3e Block Mode Read
 
 ### Input Messages:
 * OpenIMU300RI: Firmware Version (PGN 65242), Save Config (PGN 65361), Packet Rate (PGN 65365), Packet Type (PGN 65366), Digital Filter (PGN 65367), Orientation (PGN 65360) 
