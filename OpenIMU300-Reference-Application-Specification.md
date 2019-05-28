@@ -103,8 +103,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI Default Baud Rate: 500Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Roll/Pitch SSI (PGN: xyz)
-* OpenIMU300ZI UART Default Message: x0 packet, including Roll/Pitch and Angular Rate
-
+* OpenIMU300ZI UART Default Message: l1 packet
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: None
 
@@ -123,7 +122,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI Default Baud Rate: 500Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Heading (PGN: xyz), Roll/Pitch SSI (PGN: xyz)
-* OpenIMU300ZI UART Default Message: x0 packet, including Roll/Pitch, Heading and Angular Rate
+* OpenIMU300ZI UART Default Message: c1 packet
 
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: Hard_Soft Iron Cal
@@ -143,7 +142,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI Default Baud Rate: 500Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: XYZ)
-* OpenIMU300ZI UART Default Message: x0 packet, including Lat/Long
+* OpenIMU300ZI UART Default Message: g1 packet
 
 ### Input Messages:
 * OpenIMU300RI, OpenIMU300ZI: None
@@ -157,4 +156,6 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 # 4.0 Test Results:
 
-* List results from Test of 3.0
+* List results from Tests required in 3.0
+* List release notes Summary
+* Link to Downloadable/Install Ready Binaries on Aceinna Developer Site 
