@@ -60,6 +60,8 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI: Firmware Version (PGN 65242), Save Config (PGN 65361), Packet Rate (PGN 65365), Packet Type (PGN 65366), Digital Filter (PGN 65367), Orientation (PGN 65360) 
 * OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation 
 
+** TBD: Need to add Hard/Soft Iron Cal Commands **
+
 ### Debug Messages:
 * 1Hz ASCII Data
 
@@ -89,7 +91,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 * OpenIMU300RI: Firmware Version (PGN 65242), Save Config (PGN 65361), Packet Rate (PGN 65365), Packet Type (PGN 65366), Digital Filter (PGN 65367), Orientation (PGN 65360) 
 * OpenIMU300ZI: 'pG' - ping, 'gV' - version, 'gA' - get all params, 'gP' - get a param, 'sC' - save current configuration permanently, 'uP'- update param.   Params include Baud Rate, Packet Type, Packet Rate, Accel LPF, Rate LPF, and Orientation
 
-_Need to add Lever Arm _
+** TBD: Need to add Lever Arm **
 
 ### Debug Messages:
 * None
