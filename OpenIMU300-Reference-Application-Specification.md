@@ -6,9 +6,28 @@ The OpenIMU300 family supports an open source software stack for developing cust
 
 There are also **Educational** applications used for learning the OpenIMU platform.  These are _**Leveler**_, _**Compass**_, and _**GPS_Test**_.  The Leveler application uses the accelerometers to compute a static roll and pitch solution.  The Compass application uses the magnetometer to compute heading and demonstrates the procedure of Hard and Soft Iron Calibration.   The GPS Test application reads GPS Data on one port, formats into **standard** packets and outputs the data on the primary port.  **Educational** apps are functionally tested to compile and work on the hardware prior to release, but there is no performance test done.
 
-There are also **Demo** applications which are demonstrations of certain features or capabilities.  **Demo** applications are not tested, not guaranteed in any way. These may not always work or require additional debugging to make work.
+Finally Aceinna publishes **Demo** applications which are demonstrations of certain features or capabilities.  **Demo** applications are not tested, not guaranteed in any way. These may not always work or require additional debugging to make work. Availability of **Demo** applications varies and **Demo** applications may or may not be included in release updates. 
 
 ## 2.0 Detailed Specifications:
+
+# IMU Reference Application
+
+Primary Data Port:
+OpenIMU300RI - CAN
+OpenIMU300ZI - UART1 or SPI (Selectable)
+
+Debug/Console Port:
+OpenIMU300RI - RS-232, 38.4KBaud Default
+OpenIMU300ZI - UART2, 38.4KBaud Default 
+
+Output Messages:
+OpenIMU300 Default Data Output Rate: 100Hz
+OpenIMU300RI Default Baud Rate: 500Kb/s
+OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
+OpenIMU300RI Primary Message: J-1939 based, Acceleration (PGN xyz), Angular Rate (PGN xyz), Magnetic Field (PGN xyz)
+OpenIMU300ZI UART Default Message: x0 packet, including scaled Acceleration, Angular Rate, and Mangetic Field 
+OpenIMU300ZI SPI Primary Message: Burst Data
+
 
 ## 3.0 Test Requirements:
 
