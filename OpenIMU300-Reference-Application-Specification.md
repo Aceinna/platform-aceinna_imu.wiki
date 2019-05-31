@@ -37,6 +37,7 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 
 ### Debug Messages:
 * 1Hz ASCII Data
+* CLI
 
 ### Performance (Guaranteed):
 See OpenIMU300RI and OpenIMU300ZI Data Sheets
@@ -67,6 +68,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Debug Messages:
 * 1Hz ASCII Data
+* CLI
 
 ### Performance (Drive Test):
 * Roll/Pitch:  0.5 Deg (RMS)
@@ -126,6 +128,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Debug Messages:
 * 1Hz ASCII Data
+* CLI
 
 ## Compass Educational Application
 
@@ -149,6 +152,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Debug Messages:
 * 1Hz ASCII Data
+* CLI
 
 ## GPS_Test Educational Application
 
@@ -172,6 +176,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Debug Messages:
 * 1Hz ASCII Data
+* CLI
 
 # 3.0 Test Requirements:
 
