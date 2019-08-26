@@ -22,7 +22,7 @@ Finally Aceinna publishes **Demo** applications which are demonstrations of cert
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 100Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Messages: J-1939 based, Acceleration (PGN 61485), Angular Rate (PGN 61482), Magnetic Field (PGN tba)
 * OpenIMU300ZI UART Default Message: z1 packet, including scaled XYZ Acceleration, XYZ Angular Rate, XYZ Magnetic Field, and time stamp. 
@@ -54,7 +54,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 100Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, SSI2 (PGN: 61481), Heading (PGN: tba), Angular Rate (PGN: 61482), Acceleration (PGN: 61485)
 * OpenIMU300ZI UART Default Message: a1 packet, including scaled Roll, Pitch, Heading, XYZ Acceleration, XYZ Angular Rate, and time stamp
@@ -86,7 +86,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 100Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: 65267), Heading (PGN: tba), SSI2 (PGN: 61481), Angular Rate (PGN 61482), Acceleration (PGN 61485)
 * OpenIMU300ZI UART Default Message: e1 packet, including scaled Lat/Long, Roll, Pitch, Heading, and Angular Rate
@@ -118,7 +118,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 10Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Roll/Pitch SSI2 (PGN: 61481)
 * OpenIMU300ZI UART Default Message: l1 packet
@@ -142,7 +142,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 10Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Heading (PGN: xyz), Roll/Pitch SSI2 (PGN: 61482)
 * OpenIMU300ZI UART Default Message: c1 packet
@@ -166,7 +166,7 @@ See OpenIMU300RI and OpenIMU300ZI Data Sheets
 
 ### Output Messages:
 * OpenIMU300 Default Data Output Rate: 10Hz
-* OpenIMU300RI Default Baud Rate: 500Kb/s
+* OpenIMU300RI Default Baud Rate: 250Kb/s
 * OpenIMU300ZI UART Default Baud Rate: 115.2kb/s
 * OpenIMU300RI Primary Message: J-1939 based, Lat/Long (PGN: 65267)
 * OpenIMU300ZI UART Default Message: g1 packet
